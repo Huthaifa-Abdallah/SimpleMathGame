@@ -1,28 +1,17 @@
-# Guess the Number (C# Console)
+# Guess the Number
 
-A simple console game: the computer picks a random number (1–100).
-You have 6 attempts. After each guess, you get a hint (Higher/Lower).
-Win = green screen. Lose = red screen.
+A C# console game where you try to guess a randomly selected number from **1 to 100** in at most **six valid attempts**.
 
-## Features
-- Random number with `System.Random`
-- Input validation (`int.TryParse`)
-- Attempts limit (6)
-- Colorful feedback (`Console.BackgroundColor` / `Console.Clear()`)
+## How to play
 
-## How to Run
-1. Open the solution in Visual Studio (or `dotnet run` if using .NET SDK).
-2. Build & Run.
+Enter an integer when prompted. After each incorrect guess, the game tells you whether the secret number is higher or lower. Invalid input and numbers outside the range do not use an attempt. The console displays a colored win or loss screen at the end.
 
-## Structure
-- `Program.cs`  
-  - `PrintWelcomeMessage()`
-  - `PlayGame()`
-  - `TryReadGuess(...)`
-  - `PrintHint(...)`
-  - `ShowWinScreen(...)`
-  - `ShowLoseScreen(...)`
-  - `ResetColors(), SetScreen(...), WriteInfo(...)`
+## Run the game
 
-## License
-MIT
+The project targets **.NET Framework 4.7.2**.
+
+1. On Windows, install Visual Studio with .NET desktop development support and the .NET Framework 4.7.2 targeting pack.
+2. Open `SimpleMathGame.sln`.
+3. Build and run the project.
+
+The game logic and console helpers are in `Program.cs`.
